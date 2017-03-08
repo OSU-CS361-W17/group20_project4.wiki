@@ -8,6 +8,7 @@
 
 # User Story 2 - Hard mode AI changes
 **Card:** 
+
 **Conversation:**
 
 **Confirmation:**  
