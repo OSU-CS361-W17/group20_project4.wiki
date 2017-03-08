@@ -1,5 +1,5 @@
 # User Story 1 - Easy mode AI changes
-**Written By:**
+**Written By:** Rebecca Farnham
 
 **Card:**  
 
@@ -9,7 +9,7 @@
 **Confirmation:**  
 
 # User Story 2 - Hard mode AI changes
-**Written By:**
+**Written By:** Annie Lei
 
 **Card:** 
 
@@ -19,7 +19,7 @@
 
 
 # User Story 3 - Front end buttons/maybe an actual victory screen
-**Written By:**
+**Written By:** Alannah Oleson
 
 **Card:**
 
