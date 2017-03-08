@@ -1,4 +1,4 @@
-# User Story 1 - Normal mode AI changes
+# User Story 1 - Easy mode AI changes
 **Card:**  
 
 **Conversation:**  
