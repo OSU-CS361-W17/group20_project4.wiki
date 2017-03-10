@@ -1,7 +1,7 @@
-# User Story 1 - As a user I would like to have an easy mode so that I can predict the AI during the course of the game.
+# User Story 1 - Easy Mode
 **Written By:** Rebecca Farnham
 
-**Card:**  
+**Card:**  As a user I would like to have an easy mode so that I can predict the AI during the course of the game.
 
 **Conversation:**  
 
