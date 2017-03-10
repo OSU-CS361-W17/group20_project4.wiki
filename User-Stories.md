@@ -21,10 +21,10 @@ This user story is confirmed by the following tests in BattleshipModelTest.java:
 **Confirmation:**  
 
 
-# User Story 3 - Front end buttons/maybe an actual victory screen
+# User Story 3 - Allow user to switch between easy and hard mode
 **Written By:** Alannah Oleson
 
-**Card:**
+**Card:** As a user, I want to be able to switch between hard and easy game modes, so that I can play easy mode when I just want to win and play hard mode if I want a strategic challenge. 
 
 **Conversation:**
 
