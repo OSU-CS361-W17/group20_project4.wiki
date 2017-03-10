@@ -9,7 +9,7 @@
 
 **Confirmation:**  
 This user story is confirmed by the following tests in BattleshipModelTest.java:
-shootAtPlayer()
+* shootAtPlayer()
 
 # User Story 2 - Hard mode AI changes
 **Written By:** Annie Lei
