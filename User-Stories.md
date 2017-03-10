@@ -8,8 +8,8 @@
 * The AI will always fire at the user in the same pattern every game.
 
 **Confirmation:**  
-This user story is confirmed by the following tests in ________:
-thisisnotcompletetest()
+This user story is confirmed by the following tests in BattleshipModelTest.java:
+shootAtPlayer()
 
 # User Story 2 - Hard mode AI changes
 **Written By:** Annie Lei
