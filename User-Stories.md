@@ -4,7 +4,8 @@
 **Card:**  As a user I would like to have an easy mode so that I can predict the AI during the course of the game.
 
 **Conversation:**  
-
+*Every game played in easy mode will have the AI ships located in the same positions.
+*The AI will always fire at the user in the same pattern every game.
 
 **Confirmation:**  
 
