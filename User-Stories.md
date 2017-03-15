@@ -27,10 +27,15 @@ This user story is confirmed by the following tests in BattleshipModelTest.java:
 **Card:** As a user, I want to be able to switch between hard and easy game modes, so that I can play easy mode when I just want to win and play hard mode if I want a strategic challenge. 
 
 **Conversation:**
-* We should have the user choose which mode they want to play before we load up the model. 
+* We should default to easy, then have the user tell us they want to switch modes.  
 * This will need some changes on the frontend to implement the "picker" page.
 * We should send different get requests based on which one the user picks (i.e. get/easymodel or get/hardmodel)
 * This will be a lot more fun for the user and allow them to play at their level.
 
 **Confirmation:**  
-TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO TODO 
+*TO RUN OUR TESTS:*
+* If you have a current instance of the Main.java server running, kill it.
+* In IntelliJ, right click on the tests directory and click "Mark Directory as..." > "Test sources Root". The tests directory should turn green. 
+* Right click on the tests directory again, and click "Run 'All Tests' with Coverage". Our tests are automated so they will start and stop the server as needed and will not require any interaction to pass. All tests should pass and we currently show >=90% line coverage with this method.  
+
+The mode switching specifically will be confirmed by two tests: *testChangeToEasyMode()* and *testChangeToHardMode()* in MainTest.java.
