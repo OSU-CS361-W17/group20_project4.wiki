@@ -23,16 +23,17 @@ This particular user story is confirmed by the following tests in ``BattleshipMo
 
 **Confirmation:**  
 See the "**TO RUN OUR TESTS**" section at the end of this page for instructions on how to run our tests.
-This particular user story's firing feature is confirmed by the following tests in `` ``:
-*  ``TODO``
+This particular user story's firing feature is confirmed by the following tests in ``HardBattleshipModelTest.java``:
+*  ``shootAtPlayer()``
 
 The user story's ship placement feature and firing feature can be verified in the browser:
-* ``TODO`` Uncomment lines [].
+* Uncomment lines 88-92 of ``HardBattleshipModel.java``. Lines 37-48 can be uncommented as well to see what the ship locations originally were prior to and just after entering hard mode.
 * Run ``Main``
 * Go to localhost:4567
 * Optional: Verify that the game defaults to easy mode with patterned AI firing and hardcoded AI ships.
 * Hit the HARD MODE button. 
-* Return to the IntelliJ console; all the AI's ship locations should be outputted. Confirm that these locations are different from easy mode's hardcoded locations. Then return to the browser and hit those locations/other locations to confirm that the ships are where they should be/not where they shouldn't be. Repeat by mashing HARD MODE as many times as you wish and observing that the console output/game produces different locations each time.
+* Return to the IntelliJ console; all the AI's ship locations should be outputted. Confirm that these locations are different from easy mode's hardcoded locations. Then return to the browser and hit those locations/other locations to confirm that the ships are where they should be/not where they shouldn't be. Repeat by mashing HARD MODE as many times as you wish and observing that the console output/game produces different locations each time. Here's some example output-- the third chunk prints ship locations after random placement.
+![](http://i.imgur.com/LL7BTs4.png)
 * To verify random/smart AI firing, play the game in hard mode and make sure that the game behaves the way described in **Conversation**'s second bullet.
 
 # User Story 3 - Allow user to switch between easy and hard mode
