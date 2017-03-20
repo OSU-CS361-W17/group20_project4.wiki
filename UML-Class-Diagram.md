@@ -2,7 +2,7 @@
 
 ![uml class diagram](http://i.imgur.com/1ncXE2q.png)
 ### Notes:
-- There is only ever one instance of ``BattleshipModel`` per run.
+- There is only ever one instance of ``BattleshipModel`` per run and ``HardBattlrshipModel`` that is switched between depending if the user wants to play easy or hard mode.
 - ``HardBattleshipModel`` is a generalized subclass of ``BattleshipModel``. ``HardBattleshipModel`` inherits everything and adds the new attributes ``randToggle``, ``numHit``, ``length``, ``nextHit``, ``firstHit``, and ``horizontal``. It also adds two new methods, ``shootAtPlayer`` and ``setShipInfo``.
 - ``BattleshipModel`` has a compositional, "has-a" relationship with ``Ship`` since the game instance always has ten unique ``Ship``s as attributes (the player's ships and the computer's ships). There is no point in having a ``Ship`` instance that lives outside a game instance (except perhaps for use in automated tests in order to verify that ``Ship``'s default constructor is working as expected).
 - ``BattleshipModel`` has an aggregated "uses-a" relationship with ``Coordinate`` since the game instance maintains five ``ArrayList``s of ``Coordinate``s that keep track of hits, misses, and ship occupations. The hits and misses ``ArrayList``s in particular could maintain an infinite number of ``Coordinate`` objects, since we are not doing anything to prevent the recording of duplicate hits or misses. In any case, there is still meaning in having ``Coordinate`` objects exist outside the game instance-- for example, the ``Ship`` class uses them too. They are simply representations of "locations" on the game boards, and it does not matter so much whether these game boards actually exist at any given time.
