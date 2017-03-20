@@ -11,6 +11,7 @@
 See the "**TO RUN OUR TESTS**" section at the end of this page for instructions on how to run our tests.
 This particular user story is confirmed by the following tests in ``BattleshipModelTest.java``:
 * ``shootAtPlayer()``
+
 Additionally, the computer ships located in BattleshipModel.java all have preset coordinates that do not change upon starting an easy mode game.
 
 # User Story 2 - Hard mode AI changes
